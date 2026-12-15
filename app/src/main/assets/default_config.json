@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "timestamp": 1797278778,
-  "generated_at": "2026-12-14T20:06:18Z",
+  "timestamp": 1797378843,
+  "generated_at": "2026-12-15T23:54:03Z",
   "circuit_breaker": {
     "failure_threshold": 1,
     "cooldown_duration_ms": 60000,
@@ -28,7 +28,7 @@
       "is_vision": false,
       "is_primary_text": true,
       "priority": 1,
-      "latency_ms": 1199,
+      "latency_ms": 1132,
       "is_healthy": false
     },
     {
@@ -40,7 +40,7 @@
       "is_vision": false,
       "is_primary_text": false,
       "priority": 5,
-      "latency_ms": 45,
+      "latency_ms": 25,
       "is_healthy": false
     },
     {
@@ -52,7 +52,7 @@
       "is_vision": false,
       "is_primary_text": false,
       "priority": 4,
-      "latency_ms": 1264,
+      "latency_ms": 26,
       "is_healthy": false
     }
   ],
@@ -66,7 +66,7 @@
       "is_vision": true,
       "is_primary_text": false,
       "priority": 3,
-      "latency_ms": 25,
+      "latency_ms": 28,
       "is_healthy": false
     },
     {
@@ -78,7 +78,7 @@
       "is_vision": true,
       "is_primary_text": false,
       "priority": 6,
-      "latency_ms": 28,
+      "latency_ms": 62,
       "is_healthy": false
     },
     {
@@ -90,7 +90,7 @@
       "is_vision": true,
       "is_primary_text": false,
       "priority": 2,
-      "latency_ms": 39,
+      "latency_ms": 82,
       "is_healthy": false
     }
   ]
