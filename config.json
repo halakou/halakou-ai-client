@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
-  "timestamp": 1798629743,
-  "generated_at": "2026-12-30T11:22:23Z",
+  "timestamp": 1798717278,
+  "generated_at": "2026-12-31T11:41:18Z",
   "circuit_breaker": {
     "failure_threshold": 1,
     "cooldown_duration_ms": 60000,
@@ -28,7 +28,7 @@
       "is_vision": false,
       "is_primary_text": true,
       "priority": 1,
-      "latency_ms": 975,
+      "latency_ms": 1102,
       "is_healthy": false
     },
     {
@@ -40,7 +40,7 @@
       "is_vision": false,
       "is_primary_text": false,
       "priority": 5,
-      "latency_ms": 45,
+      "latency_ms": 35,
       "is_healthy": false
     },
     {
@@ -52,21 +52,21 @@
       "is_vision": false,
       "is_primary_text": false,
       "priority": 4,
-      "latency_ms": 55,
+      "latency_ms": 36,
       "is_healthy": false
     }
   ],
   "vision_models": [
     {
-      "id": "llama-3-2-vision-free",
+      "id": "gemini-2-flash-vision-free",
       "provider": "openrouter",
-      "name": "Llama 3.2 11B Vision (Free)",
-      "model": "meta-llama/llama-3.2-11b-vision-instruct:free",
+      "name": "Gemini 2.0 Flash Vision (Free)",
+      "model": "google/gemini-2.0-flash-exp:free",
       "base_url": "https://openrouter.ai/api/v1",
       "is_vision": true,
       "is_primary_text": false,
-      "priority": 3,
-      "latency_ms": 54,
+      "priority": 2,
+      "latency_ms": 48,
       "is_healthy": false
     },
     {
@@ -78,19 +78,19 @@
       "is_vision": true,
       "is_primary_text": false,
       "priority": 6,
-      "latency_ms": 59,
+      "latency_ms": 53,
       "is_healthy": false
     },
     {
-      "id": "gemini-2-flash-vision-free",
+      "id": "llama-3-2-vision-free",
       "provider": "openrouter",
-      "name": "Gemini 2.0 Flash Vision (Free)",
-      "model": "google/gemini-2.0-flash-exp:free",
+      "name": "Llama 3.2 11B Vision (Free)",
+      "model": "meta-llama/llama-3.2-11b-vision-instruct:free",
       "base_url": "https://openrouter.ai/api/v1",
       "is_vision": true,
       "is_primary_text": false,
-      "priority": 2,
-      "latency_ms": 65,
+      "priority": 3,
+      "latency_ms": 2415,
       "is_healthy": false
     }
   ]
